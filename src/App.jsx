@@ -23,7 +23,7 @@ const PROFILE = {
   graduation: "2023 — 2027",
   email: "praveenarjunan77@gmail.com",
   github: `https://github.com/${GITHUB_USER}`,
-  linkedin: "https://www.linkedin.com/",
+  linkedin: "https://www.linkedin.com/in/praveen1403/",
   intro:
     "I build intelligent applications that turn real-world problems into useful, practical products. I enjoy working across machine learning, generative AI, and full-stack development."
 };
